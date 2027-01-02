@@ -1,0 +1,111 @@
+# dependencies
+/node_modules
+/.pnp
+.pnp.*
+.yarn/*
+!.yarn/patches
+!.yarn/plugins
+!.yarn/releases
+!.yarn/versions
+
+# next.js
+/.next/
+/out/
+
+# production
+/build
+
+# misc
+.DS_Store
+Thumbs.db
+
+# debug
+*.log
+*.log.*
+
+# env files: only the example, with empty keys, may be in the repository
+.env*
+*.env
+!/.env.example
+
+# keys, certificates and credentials
+*.pem
+*.key
+*.p12
+*.pfx
+*.crt
+*.cer
+id_rsa*
+id_ed25519*
+credentials*.json
+client_secret*.json
+service-account*.json
+
+# vercel
+.vercel
+
+# typescript
+*.tsbuildinfo
+next-env.d.ts
+
+# generated prisma client
+/generated/
+
+# development email outbox
+/.outbox/
+
+# files stored locally in development
+/.storage/
+
+# backup keys
+*key*.txt
+*chave*.txt
+
+# database copies and exports (the migrations are the only SQL in the repository)
+*.age
+*.dump
+*.backup
+*.bak
+*.sqlite*
+*.db
+*.sql.gz
+*.sql
+!/prisma/migrations/**/*.sql
+*.csv
+*.jsonl
+
+# recordings, audio and uploaded documents
+*.mp3
+*.mp4
+*.m4a
+*.wav
+*.ogg
+*.webm
+*.mov
+*.pdf
+*.doc
+*.docx
+*.dotx
+*.xlsx
+*.pptx
+*.vtt
+*.srt
+/uploads/
+/recordings/
+
+# loose screenshots in the root folder
+/*.png
+/*.jpg
+/*.jpeg
+/*.webp
+
+# editor settings
+.vscode/
+.idea/
+
+# demo build
+/demo/dist/
+
+# PC edition build, and its hours if someone keeps them here
+/local/dist/
+hours*.json
